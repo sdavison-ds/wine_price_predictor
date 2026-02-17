@@ -74,9 +74,4 @@ wines = scraper.scrape_category(
 
 Start with `delay=0.3`. If you get HTTP 429/403 errors, increase the delay. If no issues, you can try `delay=0.2` for faster scraping.
 
-| Delay | ~Time for 50k wines |
-|-------|---------------------|
-| 1.0s  | 14 hours |
-| 0.5s  | 7 hours |
-| 0.2s  | 3 hours |
 
